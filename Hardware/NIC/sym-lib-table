@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TPS65261RHBR") (type "KiCad") (uri "${KIPRJMOD}/Symbols/TPS65261RHBR.kicad_sym") (options "") (descr ""))
+	(lib (name "TPS7A8701RTJR") (type "KiCad") (uri "${KIPRJMOD}/Symbols/TPS7A8701RTJR.kicad_sym") (options "") (descr ""))
+)
