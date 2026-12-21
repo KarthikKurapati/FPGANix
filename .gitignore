@@ -1,0 +1,23 @@
+# macOS Finder metadata
+.DS_Store
+._*
+
+# Local editor history (including KiCad's nested history repository)
+.history/
+
+# KiCad per-user project settings and session locks
+*.kicad_prl
+*.lck
+
+# KiCad automatic backups
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.sch-bak
+*.brd-bak
+
+# KiCad generated footprint cache
+fp-info-cache
+
+# Keep project files, schematics, PCBs, libraries, library tables,
+# and 3D models tracked.
